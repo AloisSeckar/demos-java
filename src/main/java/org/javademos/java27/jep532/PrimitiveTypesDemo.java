@@ -1,11 +1,19 @@
 package org.javademos.java27.jep532;
 
 import org.javademos.commons.IDemo;
+import org.javademos.java27.jep532.PrimitiveTypesDemo.JsonNumber;
 
 /// Demo for JDK 27 feature JEP 532 - Primitive Types in Patterns, instanceof, and switch (Fifth Preview).
 ///
 /// The status in JDK 27 is PREVIEW
 ///  => JVM option `--enable-preview` is required to use it.
+/// 
+/// ## Upcomiming removal
+/// 
+/// This feature is discontinued and will be removed in **JDK 28** in favor of new **Constant Patterns** approach.
+/// More details in <https://mail.openjdk.org/archives/list/amber-spec-experts@openjdk.org/thread/UYEK3PGOHN6R56AHJTSLPGAY363K666S/>
+/// 
+/// ## API changes
 ///
 /// ### API changes in JDK 26 (JEP 530)
 /// - unconditional exactness is defined more precisely, including value-based checks for `case` constants
